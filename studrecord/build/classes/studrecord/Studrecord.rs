@@ -1,0 +1,2 @@
+studrecord.Student
+studrecord.Studrecord
